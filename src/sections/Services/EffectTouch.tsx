@@ -56,7 +56,7 @@ export default function EffectTouch() {
       </div>
       <div ref={boxEffect} className="relative w-full h-100 lg:h-150 ">
         <Image
-          src={"/OnPageServices/Diseño Pagina Web-30.jpg"}
+          src={"/OnPageServices/4.png"}
           alt="Dg eventos"
           fill
           className="object-cover"

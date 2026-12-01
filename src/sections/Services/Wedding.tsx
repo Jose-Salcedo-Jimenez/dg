@@ -280,7 +280,7 @@ export default function Wedding() {
       </div>
       <div className="relative w-full h-100 lg:h-150">
         <Image
-          src={"/OnPageServices/Diseño Pagina Web-28.jpg"}
+          src={"/OnPageServices/1.png"}
           alt="Dg eventos"
           fill
           className="object-cover"

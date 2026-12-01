@@ -71,7 +71,7 @@ export default function DestinationWeddings() {
       </div>
       <div className="relative w-full h-100 lg:h-150 ">
         <Image
-          src={"/OnPageServices/Diseño Pagina Web-29.jpg"}
+          src={"/OnPageServices/3.png"}
           alt="Dg eventos"
           fill
           className="object-cover"

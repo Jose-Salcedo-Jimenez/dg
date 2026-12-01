@@ -57,7 +57,7 @@ export default function Information() {
       </div>
       <div ref = {boxImg  } className="relative w-full h-100 lg:h-150">
         <Image
-          src={"/OnPageServices/Diseño Pagina Web-31.jpg"}
+          src={"/OnPageServices/2.png"}
           alt="Dg eventos"
           fill
           className="object-cover"
